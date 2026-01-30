@@ -1,0 +1,13 @@
+﻿--index-url https://download.pytorch.org/whl/cu128
+--extra-index-url https://pypi.org/simple
+
+torch
+torchvision
+
+google-genai>=0.4.0
+ultralytics>=8.2.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+pillow>=10.0.0
+streamlit>=1.32.0
+pyyaml>=6.0.1

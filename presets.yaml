@@ -1,0 +1,10 @@
+﻿# Presets for detection threshold tuning
+balanced:
+  detect_conf: 0.25
+  detect_iou: 0.7
+recall_plus:
+  detect_conf: 0.15
+  detect_iou: 0.7
+recall_plus_plus:
+  detect_conf: 0.10
+  detect_iou: 0.65

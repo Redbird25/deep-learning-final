@@ -1,0 +1,41 @@
+﻿seed: 42
+paths:
+  detect_model: "weights/detect.pt"
+  cls_model: "weights/quality_cls.pt"
+  detect_data_yaml: "data/external/Fruits-detection/data.yaml"
+  cls_data_dir: "data/cls_dataset_template"
+thresholds:
+  detect_conf: 0.24
+  detect_iou: 0.45
+  cls_defect_threshold: 0.5
+  max_det: 50
+visual:
+  box_thickness: 2
+  font_scale: 0.6
+  label_offset: 6
+  label_bg_alpha: 0.6
+labels:
+  allowed_detect_classes: ["Apple", "Banana", "Orange"]
+  other_label: "other"
+  other_conf: 0.5
+tracking:
+  enabled: true
+  tracker: "bytetrack.yaml"
+  reclassify_interval: 1
+  simple_iou: 0.3
+  max_age: 30
+quality:
+  defect_on: 0.35
+  defect_off: 0.25
+  ema_alpha: 0.4
+  min_frames_on: 3
+  force_on: 0.75
+ui:
+  gallery_max_items: 24
+  thumb_size: 160
+  gallery_height: 720
+  send_full_frame: true
+  frame_send_max: 640
+llm:
+  provider: "gemini"
+  model: "gemini-3-flash-preview"
